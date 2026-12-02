@@ -1,5 +1,12 @@
 # Unreleased
-[full changelog](http://github.com/sue445/emoy_webhook/compare/1.1.24...main)
+[full changelog](http://github.com/sue445/emoy_webhook/compare/1.1.25...main)
+
+# [1.1.25](https://github.com/sue445/emoy_webhook/releases/tag/1.1.25)
+[full changelog](http://github.com/sue445/emoy_webhook/compare/1.1.24...1.1.25)
+
+* [CVE-2026-141525] Bump addressable from 2.9.2 to 2.10.0
+  * https://github.com/sue445/emoy_webhook/pull/585
+* Upgrade dependencies
 
 # [1.1.24](https://github.com/sue445/emoy_webhook/releases/tag/1.1.24)
 [full changelog](http://github.com/sue445/emoy_webhook/compare/1.1.23...1.1.24)
