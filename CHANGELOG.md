@@ -1,5 +1,12 @@
 # Unreleased
-[full changelog](http://github.com/sue445/emoy_webhook/compare/1.1.25...main)
+[full changelog](http://github.com/sue445/emoy_webhook/compare/1.2.0...main)
+
+# [1.2.0](https://github.com/sue445/emoy_webhook/releases/tag/1.2.0)
+[full changelog](http://github.com/sue445/emoy_webhook/compare/1.1.25...1.2.0)
+
+* Support `SENTRY_TAGS`
+  * https://github.com/sue445/emoy_webhook/pull/588
+* Upgrade dependencies
 
 # [1.1.25](https://github.com/sue445/emoy_webhook/releases/tag/1.1.25)
 [full changelog](http://github.com/sue445/emoy_webhook/compare/1.1.24...1.1.25)
