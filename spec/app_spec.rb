@@ -111,4 +111,32 @@ describe App do
       end
     end
   end
+
+  describe ".parse_tags" do
+    subject { App.parse_tags(tags_str) }
+
+    context "tags_str is nil" do
+      let(:tags_str) { nil }
+
+      it { should be_empty }
+    end
+
+    context "tags_str is empty" do
+      let(:tags_str) { "" }
+
+      it { should be_empty }
+    end
+
+    context "tags_str is 1 tag" do
+      let(:tags_str) { "key1:value1" }
+
+      it { should eq({"key1" => "value1"}) }
+    end
+
+    context "tags_str is 2 tags" do
+      let(:tags_str) { "key1:value1 key2:value2" }
+
+      it { should eq({"key1" => "value1", "key2" => "value2"}) }
+    end
+  end
 end

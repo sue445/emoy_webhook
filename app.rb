@@ -11,6 +11,22 @@ class App < Sinatra::Base
   helpers Sinatra::CustomLogger
   use Sentry::Rack::CaptureExceptions
 
+  # @param tags_str [String] Space-separated key:value pairs (e.g., "key1:value1 key2:value2")
+  # @return [Hash<String, String>]
+  # @example
+  #   App.parse_tags("key1:value1 key2:value2")
+  #   #=> {"key1" => "value1", "key2" => "value2"}
+  def self.parse_tags(tags_str)
+    return {} if !tags_str || tags_str.empty?
+
+    key_value_pairs = tags_str.split(" ")
+
+    key_value_pairs.each_with_object({}) do |key_value_pair, tags|
+      key, value = key_value_pair.split(":", 2)
+      tags[key.strip] = value.strip
+    end
+  end
+
   configure do
     debug_logging = ENV["DEBUG_LOGGING"] == "true"
     logger = Logger.new(STDOUT)
