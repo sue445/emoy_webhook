@@ -23,7 +23,7 @@ class App < Sinatra::Base
 
     key_value_pairs.each_with_object({}) do |key_value_pair, tags|
       key, value = key_value_pair.split(":", 2)
-      tags[key.strip] = value.strip
+      tags[key.strip] = value.strip unless value.nil?
     end
   end
 

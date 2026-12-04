@@ -138,5 +138,11 @@ describe App do
 
       it { should eq({"key1" => "value1", "key2" => "value2"}) }
     end
+
+    context "colon is not found" do
+      let(:tags_str) { "key1:value1 invalid" }
+
+      it { should eq({"key1" => "value1"}) }
+    end
   end
 end
