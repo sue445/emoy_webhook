@@ -38,9 +38,9 @@ This application is provided as a Docker image, so you can run it wherever you l
 * `PUMA_PORT` : Puma port. default is `8080`
 * `DEBUG_LOGGING` : If `true` is set, debug logs are output
 * `SENTRY_DSN` : [Sentry](https://sentry.io) DSN. This variable is optional. If you want to use Sentry, please set DSN
-* `SENTRY_TAGS` : [Sentry](https://sentry.io) tags. This variable is optional. If you want to use Sentry, please set tags
-  * This accepts space-separated `key:value` pairs. Entries without a colon are ignored.
-  * e.g. `SENTRY_TAGS="key1:value1 key2:value2"`
+* `SENTRY_TAGS` : Optional tags to attach to Sentry events.
+  * Use space-separated `key:value` pairs. Entries without a colon are ignored.
+  * Example: `SENTRY_TAGS="key1:value1 key2:value2"`
 * `REDIS_URL` : Redis URLfor notification caching (e.g. `redis://path-to-redis:6379`). See following section for details
 * `FIRESTORE_COLLECTION` : Firestore collection name for notification caching (e.g. `emoy_webhook_cache`). See following section for details
 
