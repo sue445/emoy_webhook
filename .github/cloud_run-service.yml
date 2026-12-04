@@ -27,6 +27,8 @@ spec:
           env:
             - name: FIRESTORE_COLLECTION
               value: "emoy_webhook_cache"
+            - name: SENTRY_TAGS
+              value: "service:emoy_webhook"
 
             # - name: PUMA_PORT
             #   value: "8080"
