@@ -38,6 +38,9 @@ class App < Sinatra::Base
       config.enabled_environments = %w[production development]
       config.release = File.read(File.join(__dir__, "VERSION")).strip
     end
+
+    tags = App.parse_tags(ENV["SENTRY_TAGS"])
+    Sentry.set_tags(tags) unless tags.empty?
   end
 
   before do
