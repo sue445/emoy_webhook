@@ -1,5 +1,12 @@
 # Unreleased
-[full changelog](http://github.com/sue445/emoy_webhook/compare/1.2.0...main)
+[full changelog](http://github.com/sue445/emoy_webhook/compare/1.3.0...main)
+
+# [1.3.0](https://github.com/sue445/emoy_webhook/releases/tag/1.3.0)
+[full changelog](http://github.com/sue445/emoy_webhook/compare/1.2.0...1.3.0)
+
+* Migrate to distroless
+  * https://github.com/sue445/emoy_webhook/pull/590
+* Upgrade dependencies
 
 # [1.2.0](https://github.com/sue445/emoy_webhook/releases/tag/1.2.0)
 [full changelog](http://github.com/sue445/emoy_webhook/compare/1.1.25...1.2.0)
