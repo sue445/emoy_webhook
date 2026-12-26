@@ -55,6 +55,8 @@ GEM
     google-logging-utils (0.2.2)
     google-protobuf (4.37.1)
       rake (~> 13.3)
+    google-protobuf (4.37.1-x86_64-linux-gnu)
+      rake (~> 13.3)
     googleapis-common-protos (1.11.0)
       google-protobuf (~> 4.26)
       googleapis-common-protos-types (~> 1.21)
@@ -70,6 +72,9 @@ GEM
       pstore (~> 0.1)
       signet (>= 0.16, < 2.a)
     grpc (1.86.0)
+      google-protobuf (>= 3.25, < 5.0)
+      googleapis-common-protos-types (~> 1.0)
+    grpc (1.86.0-x86_64-linux-gnu)
       google-protobuf (>= 3.25, < 5.0)
       googleapis-common-protos-types (~> 1.0)
     io-console (0.8.2)
@@ -164,6 +169,7 @@ GEM
 
 PLATFORMS
   ruby
+  x86_64-linux-gnu
 
 DEPENDENCIES
   connection_pool
@@ -203,10 +209,12 @@ CHECKSUMS
   google-cloud-location (1.6.0) sha256=d1fba7ea7534c15b042048e16ffeece250effa894d0d4c74e3b0a182360a827c
   google-logging-utils (0.2.2) sha256=ad2436ef22e918e2b1c3ad2bbaf5949f42f5389d49fd37e41b43bbdd3068e27c
   google-protobuf (4.37.1) sha256=51d3eb0a10ca20ce61eb2eaafcf6a0c8c506e0ae6952dc81bf7ba9ff9532f48a
+  google-protobuf (4.37.1-x86_64-linux-gnu) sha256=dbfec358670257ab0aa7f4455404e88b5253d592af8c84b8243161d7d420c1ea
   googleapis-common-protos (1.11.0) sha256=fe3ceefd26c9a74a3036b632cb3af05d8a368de7b74636bc5cbe05423246acf3
   googleapis-common-protos-types (1.25.0) sha256=3eac7998e9e52f506d5a68d944284b8d2f6d65d744ab92a0cdd269198a009d15
   googleauth (1.18.0) sha256=aeba2c3e935384f0745f9b720b7dbc0e705e1c29c7e68d0b445f1251c004d336
   grpc (1.86.0) sha256=cb71692a66c10086ba6909ee910620aa9154cf38352a9b03585f748234a1e8ee
+  grpc (1.86.0-x86_64-linux-gnu) sha256=b6089aa9c38370f36ace6350fb80ca71659ad730badbdd9d1b09d34d20a2aaba
   io-console (0.8.2) sha256=d6e3ae7a7cc7574f4b8893b4fca2162e57a825b223a177b7afa236c5ef9814cc
   json (3.3.2) sha256=c0bb984ea82012f44b89384d10769b0898030c1068acc5f1cd1b4f2d7ff17759
   jwt (3.5.0) sha256=ae3eee40256437d0109098107a46c97e7593a39c0f54a2a2dae7eec172eea6ef
